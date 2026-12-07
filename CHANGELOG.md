@@ -13,6 +13,8 @@
 
 ## Unreleased
 
+* Update golang.org/x/crypto and its required dependencies to address CRT security scan finding GO-2026-5932.
+
 ## v0.24.0
 ### September 25, 2026
 
